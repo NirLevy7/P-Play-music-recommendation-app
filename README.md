@@ -1,18 +1,27 @@
-# React + Vite
+# P-Play Music Recommendation Application (React / Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic music recommendation application that provides personalized music discovery by analyzing user preferences and integrating with the Spotify and iTunes APIs. The application generates custom playlists tailored to the user and focuses on performance, responsive design, and a seamless user experience.
 
-Currently, two official plugins are available:
+### Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Personalized Playlists:** Generates custom playlists based on user-selected criteria including genres, languages, release years, and favorite artists.
 
-## React Compiler
+**Spotify Integration:** Features seamless Spotify OAuth login and real-time track fetching directly into the application.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+**Music Trivia Game:** An interactive game mode allowing users to guess songs from audio previews, utilizing an iTunes API fallback to ensure track availability.
 
-Note: This will impact Vite dev & build performances.
+**Playlist Analytics:** Provides visual breakdowns of playlist characteristics, displaying decade distribution and top artists statistics.
 
-## Expanding the ESLint configuration
+**Advanced Player UI:** A built-in music player equipped with playback controls, a dynamic progress bar, and a 'Like' system for managing favorite tracks.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Library Management & Social Sharing:** Users can save generated playlists to a personal local library, rename or delete them, and easily share their favorite collections with others via WhatsApp.
+
+### Technologies & Setup
+
+1. **Frontend Architecture:** Built using React, JavaScript, Vite, and Tailwind CSS for a modern, responsive interface. Data is managed using LocalStorage.
+
+2. **Local Environment Setup:** To run the project locally:
+   - Clone the repository.
+   - Run `npm install` to install dependencies.
+   - Create a `.env` file in the root directory and add your Spotify Client ID: `VITE_SPOTIFY_CLIENT_ID=your_id_here`.
+   - Start the development server using `npm run dev`.
